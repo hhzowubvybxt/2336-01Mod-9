@@ -1,0 +1,16 @@
+debug/main.o
+debug/servermanager.o
+debug/chatserver.o
+debug/clienthandler.o
+debug/clienthandlerfactory.o
+debug/messagebroadcaster.o
+debug/clientregistry.o
+debug/servermainwindow.o
+debug/qrc_resources.o
+debug/moc_servermanager.o
+debug/moc_chatserver.o
+debug/moc_clienthandler.o
+debug/moc_clienthandlerfactory.o
+debug/moc_messagebroadcaster.o
+debug/moc_clientregistry.o
+debug/moc_servermainwindow.o

@@ -1,0 +1,40 @@
+# ============================================================
+# Docker Compose - Qt TCP 聊天系统
+#
+# 注意：Qt GUI 应用（客户端）通常在本地桌面环境运行，
+# 不适合在 Docker 容器中运行 GUI。
+# 此配置主要用于：
+# 1. 服务器端的容器化部署
+# 2. 编译验证（CI/CD）
+#
+# 使用方式：
+#   docker-compose up --build -d
+# ============================================================
+
+services:
+  # TCP 聊天服务器
+  chat-server:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: chat-server
+    ports:
+      - "8888:8888"
+    restart: unless-stopped
+    networks:
+      - chat-network
+
+  # 客户端编译验证（非常驻服务）
+  chat-client-build:
+    build:
+      context: ./frontend-user
+      dockerfile: Dockerfile
+    container_name: chat-client-build
+    # 客户端为 GUI 应用，容器中仅做编译验证
+    command: echo "Client build successful"
+    networks:
+      - chat-network
+
+networks:
+  chat-network:
+    driver: bridge

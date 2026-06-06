@@ -1,0 +1,16 @@
+release/main.o
+release/servermanager.o
+release/chatserver.o
+release/clienthandler.o
+release/clienthandlerfactory.o
+release/messagebroadcaster.o
+release/clientregistry.o
+release/servermainwindow.o
+release/qrc_resources.o
+release/moc_servermanager.o
+release/moc_chatserver.o
+release/moc_clienthandler.o
+release/moc_clienthandlerfactory.o
+release/moc_messagebroadcaster.o
+release/moc_clientregistry.o
+release/moc_servermainwindow.o

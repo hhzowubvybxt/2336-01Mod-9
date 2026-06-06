@@ -1,0 +1,14 @@
+release/main.o
+release/chatwindow.o
+release/connectionmanager.o
+release/settingsmanager.o
+release/settingsdialog.o
+release/titlebar.o
+release/chatbubbledelegate.o
+release/qrc_resources.o
+release/moc_chatwindow.o
+release/moc_connectionmanager.o
+release/moc_settingsmanager.o
+release/moc_settingsdialog.o
+release/moc_titlebar.o
+release/moc_chatbubbledelegate.o
